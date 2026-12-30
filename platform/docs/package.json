@@ -96,6 +96,7 @@
     "url-loader": "4.1.1"
   },
   "resolutions": {
+    "node-forge": "^1.5.0",
     "qs": "6.14.1",
     "lodash": "4.17.23",
     "webpack": "5.105.0",
