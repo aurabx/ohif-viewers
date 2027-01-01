@@ -175,6 +175,7 @@
     "postcss": "8.5.26",
     "ip-address": "10.5.0",
     "nx": "22.7.8",
+    "nx/https-proxy-agent": "5.0.2",
     "pacote": "21.5.1",
     "browserslist": "4.28.7",
     "smol-toml": "1.7.1",
